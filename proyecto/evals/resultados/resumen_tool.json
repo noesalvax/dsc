@@ -1,0 +1,44 @@
+{
+  "modo_rag": "tool",
+  "casos": 44,
+  "fecha": "2026-12-07 15:59",
+  "escala": "0-4",
+  "metricas": {
+    "correctness": 3.674,
+    "instruction_following": 3.558,
+    "groundedness": 4,
+    "tool_selection": 4,
+    "score_global": 3.725
+  },
+  "latencia_ms_promedio": 3173.579,
+  "tokens_promedio": 7807.209,
+  "costo_usd_promedio": 0.011,
+  "costo_usd_total": 0.4809,
+  "rag_invocado_pct": 22.7,
+  "por_categoria": {
+    "FUERA_DE_ALCANCE": {
+      "correctness": 4,
+      "instruction_following": 4,
+      "groundedness": null,
+      "tool_selection": null,
+      "score_global": 4,
+      "casos": 10
+    },
+    "RAG": {
+      "correctness": 3.3,
+      "instruction_following": 3.3,
+      "groundedness": 4,
+      "tool_selection": null,
+      "score_global": 3.533,
+      "casos": 10
+    },
+    "TOOL": {
+      "correctness": 3.708,
+      "instruction_following": 3.5,
+      "groundedness": null,
+      "tool_selection": 4,
+      "score_global": 3.736,
+      "casos": 24
+    }
+  }
+}

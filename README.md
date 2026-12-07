@@ -44,3 +44,7 @@ En GitHub, abre el PR **dentro del fork del equipo**, con base `main` y compare 
 
 Cada laboratorio indica en su guía qué carpetas y archivos crear. Mantén el código y las notas del equipo en este
 repositorio; los datos, credenciales y archivos `.env` no se suben.
+
+## Proyecto final
+
+El agente v1.0 (API, interfaz web, evaluación y documentación) está en [`proyecto/`](proyecto/README.md).

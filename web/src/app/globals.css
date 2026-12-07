@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-ink-950: #07111f;
+  --color-ink-900: #0b1b33;
+  --color-ink-800: #132a4a;
+  --color-ink-700: #1e3a60;
+  --color-canvas: #f4f6f9;
+  --color-line: #e3e7ee;
+  --color-muted: #6b778a;
+  --color-brand: #2563eb;
+  --color-brand-soft: #e8efff;
+  --color-ok: #0f9f6e;
+  --color-warn: #c2410c;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink-900);
+  font-feature-settings: "ss01", "cv11";
+}
+
+.scroll-fino {
+  scrollbar-width: thin;
+  scrollbar-color: #cfd6e2 transparent;
+}
+.scroll-oscuro {
+  scrollbar-width: thin;
+  scrollbar-color: #2a4166 transparent;
+}
+
+@keyframes cursor {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.cursor-escritura::after {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 1.05em;
+  margin-left: 2px;
+  vertical-align: -2px;
+  background: currentColor;
+  animation: cursor 1s steps(1) infinite;
+}
+
+@keyframes barrido {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+.shimmer {
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.12) 50%, transparent 100%);
+  background-size: 200% 100%;
+  animation: barrido 1.6s linear infinite;
+}

@@ -1,0 +1,15 @@
+# Backend del agente (Python 3.12)
+agent-framework-core==1.25.0
+agent-framework-openai==1.18.1
+azure-core==1.41.0
+azure-identity==1.27.0
+azure-mgmt-applicationinsights==4.1.0
+microsoft-opentelemetry==1.6.0
+opentelemetry-sdk==1.45.2
+chromadb==1.5.9
+pypdf==7.1.1
+pydantic==2.14.3
+python-dotenv==1.2.4
+fastapi==0.162.3
+uvicorn==0.54.0
+sse-starlette==3.7.0
